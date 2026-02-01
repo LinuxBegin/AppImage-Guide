@@ -54,18 +54,26 @@ Create **one folder** for all AppImages:
 ```bash
 mkdir -p ~/AppImages
 ```
+---
+
 ## 5. Installing the neccessary apps:
 
 A) Gear lever: Can be installed via [Flathub](https://flathub.org/en/apps/it.mijorus.gearlever) and copy-pasting the install link via the terminal
 B) AM (AppImage Manager): visit this official [page](https://github.com/ivan-hc/AM?tab=readme-ov-file#installation)
 
+---
+
 ## 6. Using Gear Lever
 1. Move the downloaded AppImage into the AppImages folder
 2. Right-click on it and open with gear lever
+
+---
 
 ## 7. Using AM
 1. Open the terminal
 2. Search for the app by typing `am list | grep pacakagename (or the first letters of the app)`
 3. Enter the password when prompted
+
+---
 
 **NOTE: You must manually update apps installed via AM with the `am update` command. and more importantly, do not at all costs install AppMan**
